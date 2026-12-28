@@ -2,7 +2,7 @@
 
 ## Here are some things about me
 
-- 🍵 Check out your personal digital butler - Rowbot [Git Service](https://github.com/arkorty/rowbot/)
+- 🍵 Check out your personal digital butler - [Rowbot](https://github.com/arkorty/rowbot/)
 - 🛠️ Currently Floating
 - ⚙ Built [ACEquity](https://ace.webark.in/) and [XP Finance](https://github.com/arkorty/xp/)
 - 😇 Been developing w/ MERN, FastAPI, Electron & go-chi
